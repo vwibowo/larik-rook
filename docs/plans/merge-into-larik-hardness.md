@@ -1,6 +1,10 @@
 # Plan: replace the Larik agent in larik-hardness with larik-rook
 
-Status: ready to implement; all decisions settled (see the end). Date: 2026-12-22.
+Status: implemented in larik-hardness (`pre-rook-merge` → `rook-merge`, merged into its `main`). Date: 2026-12-22.
+This repo is superseded; work continues in larik-hardness. The steps below are kept as the record of the plan and
+were checked against the tree before the merge, so some details differ from what landed. Follow-ups after the merge:
+the old-`config.json` set-aside now knows every earlier-larik key and tolerates concurrent starts (`a92fa63`), and
+plan mode and subagents deny Larik Desktop's state dirs (`b13ddbe`).
 
 ## Goal
 
