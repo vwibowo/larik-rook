@@ -1,5 +1,9 @@
 # larik-rook
 
+> **Moved.** larik-rook is now the agent in [Larik](https://github.com/vwibowo/larik), shipped as `larik` alongside
+> Larik Desktop, with its full history. This repository is archived and no longer updated. State lives in
+> `~/.config/larik` instead of `~/.larik-rook`; see Larik's README for moving it over.
+
 A Go port of the ideas in [microsoft/FreeHand](https://github.com/microsoft/FreeHand): an agent harness that leaves
 the decisions to the model. One `bash` tool, a ~100-word runtime prompt, a context the model edits itself
 (`transcript.json`), and a meter after every turn. Build mode keeps the minimal tool loop; Plan mode provides enforced
